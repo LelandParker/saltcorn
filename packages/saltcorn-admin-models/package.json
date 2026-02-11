@@ -38,7 +38,7 @@
     "dateformat": "^4.6.3",
     "node-fetch": "2.6.9",
     "tmp-promise": "^3.0.3",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "ssh2-sftp-client": "11.0.0"
   },
   "repository": "github:saltcorn/saltcorn",
